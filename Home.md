@@ -23,6 +23,7 @@ Open question: What is an Objective?
    e.g., a robot fails with some action
    -> push down this responsibility to the execution framework
  - Assignment of robots to actions that are "selected" by the planner
+
 Open Questions:
  - What kind of PDDL is needed
  - How to deal with partial effects mid-execution
